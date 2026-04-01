@@ -1,5 +1,5 @@
 # 📘 Python Programming Lab Experiments
-### PALB-1_Python-Programming-
+### PYTHON-PALB1
 
 This repository contains a comprehensive collection of Python solutions for lab experiments, organized from basic operations to advanced competitive programming challenges. Each experiment corresponds to requirements extracted from course-provided sheets.
 
@@ -9,7 +9,7 @@ This repository contains a comprehensive collection of Python solutions for lab 
 
 The experiments are organized into six sheets, reflecting a progressive learning path:
 
-### 📁 [Sheet 1: Basic Python Operations](file:///Users/arsh/Desktop/work/clgWork/PYTHON/PALB-1_Python-Programming-/sheet1/)
+
 Focuses on fundamental concepts like arithmetic, logic building, and basic input/output.
 - `circle_area_perimeter.py`
 - `sum_n_natural_numbers.py`
@@ -27,7 +27,7 @@ Covers data structure basics, Roman numerals, and simple recursively-defined pro
 - `binary_tree_inorder_traversal.py`
 - *And more (14 total)*
 
-### 📁 [Sheet 3: Advanced Data Structures & Algorithms](file:///Users/arsh/Desktop/work/clgWork/PYTHON/PALB-1_Python-Programming-/sheet3/)
+
 Includes problems on backtracking, 2D matrix manipulation, and advanced searching techniques.
 - `combination_sum.py`
 - `word_search.py`
@@ -36,7 +36,7 @@ Includes problems on backtracking, 2D matrix manipulation, and advanced searchin
 - `search_rotated_array.py`
 - *And more (14 total)*
 
-### 📁 [Sheet 4: Complex Matrix & Array Problems](file:///Users/arsh/Desktop/work/clgWork/PYTHON/PALB-1_Python-Programming-/sheet4/)
+
 Focuses on prefix sums, greedy strategies, and monotonic stack optimizations.
 - `prefix_sum_2d.py`
 - `previous_smaller_element.py`
@@ -45,7 +45,7 @@ Focuses on prefix sums, greedy strategies, and monotonic stack optimizations.
 - `132_pattern.py`
 - *And more (14 total)*
 
-### 📁 [Sheet 5: String Manipulation & Optimization](file:///Users/arsh/Desktop/work/clgWork/PYTHON/PALB-1_Python-Programming-/sheet5/)
+
 Advanced string processing, frequency analysis, and ratio-balancing problems.
 - `min_swaps_binary.py`
 - `shortest_vowel_substring.py`
@@ -54,7 +54,7 @@ Advanced string processing, frequency analysis, and ratio-balancing problems.
 - `unique_vowel_strings.py`
 - *And more (14 total)*
 
-### 📁 [Sheet 6: Competitive Programming Challenges](file:///Users/arsh/Desktop/work/clgWork/PYTHON/PALB-1_Python-Programming-/sheet6/)
+
 High-impact problems involving advanced optimization, interval merging, and space-efficient algorithms.
 - `kth_smallest_element.py`
 - `merge_intervals.py`
